@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabuada</title>
+</head>
+
+<body>
+
+    <h3>Tabuada</h3>
+    <form>
+        <label>Número</label>
+        <input type="text" id="num">
+    </form>
+
+    <button onclick="gerar()">gerar</button>
+    <p id="tab"></p>
+
+</body>
+<script>
+
+    // tabuada
+    function gerar() {
+
+        let num = Number(document.getElementById("num").value);
+        if(num < 1 || num > 100 || num == null){
+            document.getElementById("tab").innerHTML = "entrada invalida";
+        }
+
+        else{
+            let text = "";
+
+        for (let cont = 1; cont <= 10; cont++) {
+            text = text + num + " x " + cont + " = " + num * cont + "<br>";
+        }
+
+        document.getElementById("tab").innerHTML = text;
+        }
+    }
+
+
+</script>
+
+</html>

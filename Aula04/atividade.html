@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade Laços de Repetição</title>
+</head>
+
+<body>
+    <h2>While - 1 a 200</h2>
+    <p id="while"></p>
+
+    <h2>For - 1 a 200</h2>
+    <p id="for"></p>
+
+</body>
+<script>
+    // 1 - 200 / While
+
+    let contador = 1;
+    let text = "";
+
+    while (contador <= 200) {
+        text = text + contador + "<br>"
+        contador++;
+    }
+
+    document.getElementById("while").innerHTML = text;
+
+    // 1 - 200 / for
+    let texto = "";
+
+    for (let cont = 1; cont <= 200; cont++) {
+        texto = texto + cont + "<br>";
+    }
+
+    document.getElementById("for").innerHTML = texto;
+
+</script>
+
+</html>
